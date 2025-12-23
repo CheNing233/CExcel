@@ -1,0 +1,93 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Project ToolsVersion="4.0" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <ItemGroup>
+    <Filter Include="Source">
+      <UniqueIdentifier>{7b188227-fe96-4804-ac4e-2e6fb27b7fb1}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Bin">
+      <UniqueIdentifier>{33c05d20-de9d-48df-94cf-1b47bea17aee}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Widget">
+      <UniqueIdentifier>{9eeb6d63-9d5e-4eaa-bfc6-9edbc1dd20be}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Include">
+      <UniqueIdentifier>{bb6c7962-bc14-46d4-b430-b2d458b9ecbe}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Include\Widget">
+      <UniqueIdentifier>{b5d54e35-31e4-46a0-88d6-8bebfe81fdda}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Include\Bin">
+      <UniqueIdentifier>{b97c108e-8a5e-4672-94e7-47a79122ee70}</UniqueIdentifier>
+    </Filter>
+  </ItemGroup>
+  <ItemGroup>
+    <ClCompile Include="CEXCEL.c">
+      <Filter>Source</Filter>
+    </ClCompile>
+    <ClCompile Include="ui.c">
+      <Filter>Source</Filter>
+    </ClCompile>
+    <ClCompile Include="file.c">
+      <Filter>Source</Filter>
+    </ClCompile>
+    <ClCompile Include="guid.c">
+      <Filter>Bin</Filter>
+    </ClCompile>
+    <ClCompile Include="linkList.c">
+      <Filter>Bin</Filter>
+    </ClCompile>
+    <ClCompile Include="match.c">
+      <Filter>Bin</Filter>
+    </ClCompile>
+    <ClCompile Include="sort.c">
+      <Filter>Bin</Filter>
+    </ClCompile>
+    <ClCompile Include="stack.c">
+      <Filter>Bin</Filter>
+    </ClCompile>
+    <ClCompile Include="inputBox.c">
+      <Filter>Widget</Filter>
+    </ClCompile>
+    <ClCompile Include="table.c">
+      <Filter>Widget</Filter>
+    </ClCompile>
+    <ClCompile Include="topBar.c">
+      <Filter>Widget</Filter>
+    </ClCompile>
+  </ItemGroup>
+  <ItemGroup>
+    <ClInclude Include="CEXCEL.h">
+      <Filter>Include</Filter>
+    </ClInclude>
+    <ClInclude Include="ui.h">
+      <Filter>Include</Filter>
+    </ClInclude>
+    <ClInclude Include="table.h">
+      <Filter>Include\Widget</Filter>
+    </ClInclude>
+    <ClInclude Include="topBar.h">
+      <Filter>Include\Widget</Filter>
+    </ClInclude>
+    <ClInclude Include="inputBox.h">
+      <Filter>Include\Widget</Filter>
+    </ClInclude>
+    <ClInclude Include="file.h">
+      <Filter>Include</Filter>
+    </ClInclude>
+    <ClInclude Include="guid.h">
+      <Filter>Include\Bin</Filter>
+    </ClInclude>
+    <ClInclude Include="linkList.h">
+      <Filter>Include\Bin</Filter>
+    </ClInclude>
+    <ClInclude Include="match.h">
+      <Filter>Include\Bin</Filter>
+    </ClInclude>
+    <ClInclude Include="sort.h">
+      <Filter>Include\Bin</Filter>
+    </ClInclude>
+    <ClInclude Include="stack.h">
+      <Filter>Include\Bin</Filter>
+    </ClInclude>
+  </ItemGroup>
+</Project>
